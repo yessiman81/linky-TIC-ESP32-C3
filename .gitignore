@@ -1,0 +1,21 @@
+# Compilation
+*.o
+*.elf
+*.bin
+!firmware/test/frame_std.bin
+build/
+.pio/
+# Fichiers générés par les tests et outils
+firmware/test/t
+firmware/test/a.out
+firmware/apercu/*.inc
+firmware/apercu/shim_config
+firmware/apercu/shim_lecture
+simulations/r*.json
+__pycache__/
+# KiCad
+*-backups/
+*.kicad_prl
+fp-info-cache
+_autosave-*
+*.lck

@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "linky")(type "KiCad")(uri "${KIPRJMOD}/linky.pretty")(options "")(descr "Empreintes spécifiques du module Linky"))
+)
