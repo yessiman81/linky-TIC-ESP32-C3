@@ -1,0 +1,14 @@
+%%TF.GenerationSoftware,linky-rev2,generateur maison,1.0*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+%MOMM*%
+%LPD*%
+%ADD10C,0.1000*%
+G01*
+D10*
+X0Y30000000D02*
+X58000000Y30000000D01*
+X58000000Y0D01*
+X0Y0D01*
+X0Y30000000D01*
+M02*

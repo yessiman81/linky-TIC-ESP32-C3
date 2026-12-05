@@ -1,0 +1,37 @@
+﻿Références;Quantité;Valeur;Empreinte;Fabricant;Référence fabricant;Description
+C1;1;100n 25V;C_0603_1608Metric;;X7R 25 V;
+C2;1;1u 25V;C_0805_2012Metric;;X7R 25 V;
+C3;1;1,5F 5,5V;SuperCap_17x8.5x22_P12mm_Couche;CAP-XX;HY25R58E22V155RN;Supercondensateur couché sous la C3 Mini (équiv. CDE DGH155Q5R5)
+C4;1;4u7 10V;C_0805_2012Metric;;X5R 10 V;
+C5;1;10n;C_0603_1608Metric;;X7R;
+C6;1;100n;C_0603_1608Metric;;X7R;
+D1;1;BAT54C;SOT-23;Nexperia;BAT54C,215;Schottky double cathode commune (pont, côté +)
+D2;1;BAT54A;SOT-23;Nexperia;BAT54A,215;Schottky double anode commune (pont, côté −)
+D3;1;SMAJ20CA;D_SMA;Littelfuse;SMAJ20CA;TVS bidirectionnelle 20 V (TIC 13 Vrms à vide = 18,4 V crête)
+J1;1;Bornier TIC;TerminalBlock_Phoenix_MKDS-1,5-3_1x03_P5.00mm_Horizontal;Phoenix Contact;MKDS 1,5/ 3 (pas 5,0 mm);Bornier à vis 3 pôles I1 / I2 / A
+J2;1;C3 Mini rangée 3V3–RST;PinSocket_1x08_P2.54mm_Vertical;;Barrette femelle 1x8 2,54 mm, H 8,5 mm (ou 11 mm);Support LOLIN C3 Mini, rangée 1
+J3;1;C3 Mini rangée 5V–TX;PinSocket_1x08_P2.54mm_Vertical;;Barrette femelle 1x8 2,54 mm, H 8,5 mm (ou 11 mm);Support LOLIN C3 Mini, rangée 2
+Q1;1;2N7002;SOT-23;Nexperia;2N7002;Inverseur du signal TIC (remplace BS170)
+Q2;1;BSS138;SOT-23;onsemi;BSS138;Commande du transistor P
+Q3;1;AO3401A;SOT-23;Alpha & Omega;AO3401A;Interrupteur d'alimentation de la C3 Mini
+R1;1;680;R_0603_1608Metric;;;
+R2;1;4k7;R_0603_1608Metric;;;
+R3;1;10k;R_0603_1608Metric;;;
+R5;1;2M 1%;R_0603_1608Metric;;1 %;
+R6, R9;2;1M 1%;R_0603_1608Metric;;1 %;
+R7;1;9M53 1%;R_0603_1608Metric;;1 %;
+R8;1;1M;R_0603_1608Metric;;;
+R10;1;470k 1%;R_0603_1608Metric;;1 %;
+TP1;1;VCAP;TestPoint_Pad_D1.5mm;;;
+TP2;1;5V_C3;TestPoint_Pad_D1.5mm;;;
+TP3;1;3V3;TestPoint_Pad_D1.5mm;;;
+TP4;1;TIC_RX;TestPoint_Pad_D1.5mm;;;
+TP5;1;GND;TestPoint_Pad_D1.5mm;;;
+U2;1;HT7550-1;SOT-89-3;Holtek;HT7550-1 (SOT-89);Régulateur 5,0 V, entrée 24 V, Iq 2,5 µA
+U3;1;PC814A;DIP-4_W7.62mm;Sharp;PC814A;"Optocoupleur entrée AC, rang A (CTR 50–150 %) ; équivalent LTV-814A"
+U5;1;TLV3012B;SOT-23-6;Texas Instruments;TLV3012B (DBV);Comparateur + référence 1,242 V, démarrage auto
+U6;1;LM66100;SOT-363_SC-70-6;Texas Instruments;LM66100DCKR;Idéal-diode 1,5 A : empêche l'USB (VBUS) de recharger le supercondensateur
+
+(hors PCB);1;LOLIN C3 Mini v2.1;—;Wemos;LOLIN C3 Mini v2.1;Module ESP32-C3, firmware linky-c3.ino
+(hors PCB);2;Barrette mâle 1x8;—;;2,54 mm;Fournie avec la C3 Mini, à souder sur le module
+(hors PCB);1;Adhésif double face;—;;;Maintien du supercondensateur couché
