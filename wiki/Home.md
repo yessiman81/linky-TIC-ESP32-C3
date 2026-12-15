@@ -83,7 +83,7 @@ Une trame n'est acceptée que si **toutes** ses lignes ont une somme de contrôl
 
 ## 3. Matériel : vue d'ensemble
 
-![PCB routé](https://github.com/yessiman81/linky-TIC-ESP32-C3/raw/main/docs/images/routage.png)
+![PCB rév. 2.3 avec ses composants (aperçu 3D JLCPCB)](https://github.com/yessiman81/linky-TIC-ESP32-C3/raw/main/docs/images/pcb-rev2.3-jlcpcb.jpg)
 
 - Carte de **58 × 30 mm**, 2 couches, pour une **LOLIN C3 Mini v2.1** montée sur barrettes femelles.
 - Le supercondensateur est **couché sous la C3 Mini**, entre les barrettes.
