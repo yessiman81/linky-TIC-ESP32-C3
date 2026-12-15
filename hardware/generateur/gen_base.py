@@ -30,6 +30,8 @@ LIB = {
      smd("2",0.9,0,2.4,2.0)], crt=(-2.9,-2.5,2.4,2.5), model="Package_TO_SOT_SMD.3dshapes/SOT-89-3.wrl"),
  "Diode_SMD:D_SMA": dict(pads=[smd("1",-2.0,0,2.5,1.8), smd("2",2.0,0,2.5,1.8)], crt=(-3.5,-1.65,3.5,1.65),
      model="Diode_SMD.3dshapes/D_SMA.wrl"),
+ "linky:SMDIP-4_W9.3mm": dict(pads=[smd("1",-4.65,-1.27,1.6,1.3), smd("2",-4.65,1.27,1.6,1.3), smd("3",4.65,1.27,1.6,1.3), smd("4",4.65,-1.27,1.6,1.3)],
+     crt=(-5.7,-2.6,5.7,2.6), model="Package_DIP.3dshapes/SMDIP-4_W9.53mm.wrl", body=(-3.25,-2.3,3.25,2.3)),
  "Package_DIP:DIP-4_W7.62mm": dict(pads=[tht("1",0,0,1.6,0.8,"rect"), tht("2",0,2.54,1.6,0.8), tht("3",7.62,2.54,1.6,0.8), tht("4",7.62,0,1.6,0.8)],
      crt=(-1.1,-1.55,8.7,4.1), model="Package_DIP.3dshapes/DIP-4_W7.62mm.wrl"),
  "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3_1x03_P5.00mm_Horizontal": dict(

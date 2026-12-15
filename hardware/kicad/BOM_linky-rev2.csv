@@ -28,7 +28,7 @@ TP3;1;3V3;TestPoint_Pad_D1.5mm;;;
 TP4;1;TIC_RX;TestPoint_Pad_D1.5mm;;;
 TP5;1;GND;TestPoint_Pad_D1.5mm;;;
 U2;1;HT7550-1;SOT-89-3;Holtek;HT7550-1 (SOT-89);Régulateur 5,0 V, entrée 24 V, Iq 2,5 µA
-U3;1;PC814A;DIP-4_W7.62mm;Sharp;PC814A;"Optocoupleur entrée AC, rang A (CTR 50–150 %) ; équivalent LTV-814A"
+U3;1;LTV-814S-A;SMDIP-4_W9.3mm;Lite-On;LTV-814S-TA1-A;"Optocoupleur entrée AC, rang A (CTR 50–150 %), boîtier DIP-4 CMS (gull-wing) ; équivalent PC814A"
 U5;1;TLV3012B;SOT-23-6;Texas Instruments;TLV3012B (DBV);Comparateur + référence 1,242 V, démarrage auto
 U6;1;LM66100;SOT-363_SC-70-6;Texas Instruments;LM66100DCKR;Idéal-diode 1,5 A : empêche l'USB (VBUS) de recharger le supercondensateur
 

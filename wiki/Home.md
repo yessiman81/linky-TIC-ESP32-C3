@@ -105,7 +105,7 @@ Une trame n'est acceptée que si **toutes** ses lignes ont une somme de contrôl
 | R5, R6, R7 | 2,00 M / 1,00 M / 10 M (1 %) | Seuils 3,97 V / 3,31 V |
 | Q2, Q3 | BSS138, AO3401A | Interrupteur d'alimentation de la C3 Mini |
 | U6 | LM66100 (SC-70-6) | Idéal-diode : l'USB ne recharge pas le supercondensateur |
-| U3 | PC814A (ou LTV-814A) | Optocoupleur à entrée alternative |
+| U3 | LTV-814S-TA1-A (CMS, posé par JLCPCB ; équivalent du PC814A) | Optocoupleur à entrée alternative |
 | R1, R2, R3 | 680 Ω / 4,7 kΩ / 10 kΩ | Réception TIC |
 | Q1 | 2N7002 | Remise en forme du signal vers GPIO20 |
 | R9, R10, C6 | 1 M / 470 k / 100 nF | Mesure de la tension du supercondensateur (GPIO3) |

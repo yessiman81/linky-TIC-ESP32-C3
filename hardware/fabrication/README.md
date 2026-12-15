@@ -29,8 +29,17 @@ Les résistances et condensateurs sont pris en **« Basique »** autant que poss
 | R8 | 1 MΩ | C22935 | Basique | |
 | R10 | 470 kΩ 1 % | C23178 | Basique | mesure de tension |
 | U2 | HT7550-1 | C16106 | Étendu | SOT-89 |
+| U3 | LTV-814S-TA1-A | C108051 | Étendu | optocoupleur CMS (DIP-4 gull-wing), rang A |
 | U5 | TLV3012BIDBVR | C20345924 | Étendu | indispensable (UVLO) |
 | U6 | LM66100DCKR | C2869734 | Étendu | |
+
+## U3 : optocoupleur en CMS (rév. 2.2b)
+
+Le Sharp PC814A traversant est arrêté et le LTV-814-A traversant est en rupture chez Mouser. U3 passe donc en **LTV-814S-TA1-A** (même puce que le LTV-814-A, pattes pliées pour la pose en surface), posé par JLCPCB.
+
+- Nouvelle empreinte `linky:SMDIP-4_W9.3mm` : pastilles 1,6 × 1,3 mm, pas 2,54 mm, entraxe des rangées 9,3 mm. Elle accepte aussi le Vishay SFH620A-2X007 ou un PC814 « option I ».
+- U3 centré en (14,6 ; 19,5), Q1 décalé de 1,1 mm vers la droite pour faire de la place ; carte entièrement reroutée (0 défaut d'isolement, tous les réseaux connectés).
+- Brochage inchangé : 1–2 LED tête-bêche, 3 émetteur, 4 collecteur. Les valeurs R1 = 680 Ω et R2 = 4,7 kΩ restent valables.
 
 ## R7 : 10 MΩ au lieu de 9,53 MΩ
 
@@ -44,7 +53,6 @@ Simulation `simulations/t2_alim.py` avec les tolérances à 1 % : marche 3,89–
 ## À souder soi-même (non posés par JLCPCB)
 
 - C3 : supercondensateur 1,5 F / 5,5 V (CDE DGH155Q5R5 chez Mouser, ou CAP-XX HY25R58E22V155RN) ;
-- U3 : optocoupleur à entrée alternative en DIP-4 traversant. Le Sharp PC814A est arrêté. Chez Mouser : **Vishay SFH620A-2** (782-SFH620A-2, CTR 63–200 %, en stock), ou Lite-On LTV-814-A (859-LTV-814-A, souvent en rupture), ou Lite-On LTV-814 (859-LTV-814, CTR 20–300 %, dépannage). Ne pas prendre les versions CMS (suffixes S, HS, X007…) ;
 - J1 : bornier 3 points au pas de 5 mm ;
 - J2, J3 : barrettes femelles 1 × 8 au pas de 2,54 mm ;
 - la carte LOLIN C3 Mini v2.1.
@@ -66,6 +74,7 @@ Les modèles 3D de LCSC n'ont pas tous la même orientation de référence que l
 | U2 | SOT-89-3 | 0 | 180 |
 | U5 | SOT-23-6 | 0 | 270 |
 | U6 | SC-70-6 | 270 | 180 |
+| U3 | SMDIP-4 (LTV-814S) | 0 | 270 (**à confirmer** sur l'aperçu 3D) |
 
 Dans l'aperçu, le point rose (broche 1 de la pièce) doit tomber sur la broche 1 de l'empreinte : en haut à gauche pour les SOT-23, SOT-89 et SOT-23-6 ; en haut à droite pour U6.
 Si on change de référence LCSC (autre fabricant), il faut revérifier : deux SOT-23 de fabricants différents peuvent demander des rotations différentes (c'est le cas ici entre D1/D2 et Q1–Q3).

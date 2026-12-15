@@ -115,7 +115,7 @@ bom=list(csv.reader(open('/home/claude/kicad2/linky-rev2/BOM_linky-rev2.csv',enc
 smd_refs=[]
 # Rotations corrigées d'après l'aperçu 3D de JLCPCB (15/12/2026) : les modèles LCSC
 # n'ont pas la même orientation de référence que les empreintes KiCad.
-JLC_ROT={'D1':270,'D2':270,'Q1':180,'Q2':180,'Q3':180,'U2':180,'U5':270,'U6':180}
+JLC_ROT={'U3':270,'D1':270,'D2':270,'Q1':180,'Q2':180,'Q3':180,'U2':180,'U5':270,'U6':180}
 with open(OUT+'/CPL_linky-rev2_JLCPCB.csv','w',newline='') as fh:
     w=csv.writer(fh); w.writerow(["Designator","Mid X","Mid Y","Layer","Rotation"])
     for p in P:
@@ -124,10 +124,13 @@ with open(OUT+'/CPL_linky-rev2_JLCPCB.csv','w',newline='') as fh:
         if p['ref'].startswith(('R','C')): mx,my=p['x'],p['y']
         else: mx,my=p['x'],p['y']
         w.writerow([p['ref'],"%.3fmm"%mx,"%.3fmm"%(BH-my),"Top","%d"%JLC_ROT.get(p['ref'],p['rot']%360)]); smd_refs.append(p['ref'])
+# Références LCSC vérifiées (décembre 2026)
+LCSC={'C1':'C14663','C2':'C28323','C4':'C1779','C5':'C57112','C6':'C14663','D1':'C22466350','D2':'C7502690','D3':'C19077540','Q1':'C8545','Q2':'C7420339','Q3':'C15127','R1':'C23228','R2':'C23162','R3':'C25804','R5':'C22976','R6, R9':'C22935','R6,R9':'C22935','R7':'C7250','R8':'C22935','R10':'C23178','U2':'C16106','U3':'C108051','U5':'C20345924','U6':'C2869734'}
+MPN={'C1':'Yageo CC0603KRX7R9BB104 (50 V)','C6':'Yageo CC0603KRX7R9BB104 (50 V)','C2':'Samsung CL21B105KBFNNNE (50 V)','C4':'Samsung CL21A475KAQNNNE (25 V)','C5':'FH 0603B103K500NT','R1':'UNI-ROYAL 0603WAF6800T5E','R2':'UNI-ROYAL 0603WAF4701T5E','R3':'UNI-ROYAL 0603WAF1002T5E','R5':'UNI-ROYAL 0603WAF2004T5E (1 %)','R6,R9':'UNI-ROYAL 0603WAF1004T5E (1 %)','R7':'UNI-ROYAL 0603WAF1005T5E (1 %)','R8':'UNI-ROYAL 0603WAF1004T5E','R10':'UNI-ROYAL 0603WAF4703T5E (1 %)','U3':'Lite-On LTV-814S-TA1-A','U5':'Texas Instruments TLV3012BIDBVR'}
 with open(OUT+'/BOM_linky-rev2_JLCPCB.csv','w',newline='') as fh:
     w=csv.writer(fh); w.writerow(["Comment","Designator","Footprint","LCSC Part #","Fabricant / MPN"])
     for row in bom[1:]:
         if not row or row[0].startswith('(hors'): continue
         refs=[r.strip() for r in row[0].split(',') if r.strip() in smd_refs]
-        if refs: w.writerow([row[2],",".join(refs),row[3],"",(row[4]+" "+row[5]).strip()])
+        if refs: w.writerow([row[2],",".join(refs),row[3],LCSC.get(",".join(refs),""),MPN.get(",".join(refs),(row[4]+" "+row[5]).strip())])
 print("OK", len(R['tracks']),"pistes", len(R['vias']),"vias", "SMD placés:",len(smd_refs))
