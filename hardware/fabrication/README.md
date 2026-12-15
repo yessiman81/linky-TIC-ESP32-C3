@@ -44,7 +44,7 @@ Simulation `simulations/t2_alim.py` avec les tolérances à 1 % : marche 3,89–
 ## À souder soi-même (non posés par JLCPCB)
 
 - C3 : supercondensateur 1,5 F / 5,5 V (CDE DGH155Q5R5 chez Mouser, ou CAP-XX HY25R58E22V155RN) ;
-- U3 : optocoupleur PC814A (DIP-4) ;
+- U3 : optocoupleur à entrée alternative en DIP-4 traversant. Le Sharp PC814A est arrêté. Chez Mouser : **Vishay SFH620A-2** (782-SFH620A-2, CTR 63–200 %, en stock), ou Lite-On LTV-814-A (859-LTV-814-A, souvent en rupture), ou Lite-On LTV-814 (859-LTV-814, CTR 20–300 %, dépannage). Ne pas prendre les versions CMS (suffixes S, HS, X007…) ;
 - J1 : bornier 3 points au pas de 5 mm ;
 - J2, J3 : barrettes femelles 1 × 8 au pas de 2,54 mm ;
 - la carte LOLIN C3 Mini v2.1.
