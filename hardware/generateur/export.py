@@ -113,6 +113,9 @@ zf.close()
 P=json.load(open('/home/claude/kicad2/geom.json'))['P']
 bom=list(csv.reader(open('/home/claude/kicad2/linky-rev2/BOM_linky-rev2.csv',encoding='utf-8-sig'),delimiter=';'))
 smd_refs=[]
+# Rotations corrigées d'après l'aperçu 3D de JLCPCB (15/12/2026) : les modèles LCSC
+# n'ont pas la même orientation de référence que les empreintes KiCad.
+JLC_ROT={'D1':270,'D2':270,'Q1':180,'Q2':180,'Q3':180,'U2':180,'U5':270,'U6':180}
 with open(OUT+'/CPL_linky-rev2_JLCPCB.csv','w',newline='') as fh:
     w=csv.writer(fh); w.writerow(["Designator","Mid X","Mid Y","Layer","Rotation"])
     for p in P:
@@ -120,7 +123,7 @@ with open(OUT+'/CPL_linky-rev2_JLCPCB.csv','w',newline='') as fh:
         pads=G['pads'][p['ref']]; mx=sum(q['ax'] for q in pads)/len(pads); my=sum(q['ay'] for q in pads)/len(pads)
         if p['ref'].startswith(('R','C')): mx,my=p['x'],p['y']
         else: mx,my=p['x'],p['y']
-        w.writerow([p['ref'],"%.3fmm"%mx,"%.3fmm"%(BH-my),"Top","%d"%(p['rot']%360)]); smd_refs.append(p['ref'])
+        w.writerow([p['ref'],"%.3fmm"%mx,"%.3fmm"%(BH-my),"Top","%d"%JLC_ROT.get(p['ref'],p['rot']%360)]); smd_refs.append(p['ref'])
 with open(OUT+'/BOM_linky-rev2_JLCPCB.csv','w',newline='') as fh:
     w=csv.writer(fh); w.writerow(["Comment","Designator","Footprint","LCSC Part #","Fabricant / MPN"])
     for row in bom[1:]:

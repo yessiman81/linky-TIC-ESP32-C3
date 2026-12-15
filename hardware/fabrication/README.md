@@ -54,3 +54,18 @@ Simulation `simulations/t2_alim.py` avec les tolérances à 1 % : marche 3,89–
 - L'outil propose parfois une **5 %** pour une valeur demandée à 1 % (vu pour R5 : RTT03205JTP). Vérifier la colonne tolérance.
 - Il remplace parfois une pièce « Basique » par une « Étendu » équivalente (vu pour C2, R1, R3) : cela ajoute des frais pour rien.
 - Les lignes « Unconfirmed » doivent être confirmées une par une, sinon elles ne sont pas posées.
+
+## Rotations dans le fichier CPL
+
+Les modèles 3D de LCSC n'ont pas tous la même orientation de référence que les empreintes KiCad. Corrections appliquées d'après l'aperçu 3D de JLCPCB :
+
+| Repère | Boîtier | Rotation KiCad | Rotation CPL |
+|---|---|---|---|
+| D1, D2 | SOT-23 (BAT54C/A hongjiacheng) | 0 | 270 |
+| Q1, Q2, Q3 | SOT-23 | 0 | 180 |
+| U2 | SOT-89-3 | 0 | 180 |
+| U5 | SOT-23-6 | 0 | 270 |
+| U6 | SC-70-6 | 270 | 180 |
+
+Dans l'aperçu, le point rose (broche 1 de la pièce) doit tomber sur la broche 1 de l'empreinte : en haut à gauche pour les SOT-23, SOT-89 et SOT-23-6 ; en haut à droite pour U6.
+Si on change de référence LCSC (autre fabricant), il faut revérifier : deux SOT-23 de fabricants différents peuvent demander des rotations différentes (c'est le cas ici entre D1/D2 et Q1–Q3).
