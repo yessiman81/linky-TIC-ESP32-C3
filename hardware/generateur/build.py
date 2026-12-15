@@ -153,7 +153,7 @@ for i,t in enumerate(notes): text(t, 330.2, 200.66 + i*5.08, 1.5, i == 0)
 
 libs = " ".join(libsym(s) for s in SYM)
 schtxt = ('(kicad_sch (version 20231120) (generator "eeschema") (generator_version "8.0") (uuid "%s") (paper "A3")\n'
-  '(title_block (title "Module Linky TIC vers MQTT - LOLIN C3 Mini") (date "2026-12-02") (rev "2.2") (comment 1 "Alimenté par la TIC (A / I1), supercondensateur 5,5 V, démarrage automatique"))\n'
+  '(title_block (title "Module Linky TIC vers MQTT - LOLIN C3 Mini") (date "2026-12-02") (rev "2.3") (comment 1 "Alimenté par la TIC (A / I1), supercondensateur 5,5 V, démarrage automatique"))\n'
   '(lib_symbols %s)\n%s\n(sheet_instances (path "/" (page "1")))\n)\n') % (ROOT, libs, "\n".join(sch))
 open(OUT + "/%s.kicad_sch" % PROJECT, "w").write(schtxt)
 

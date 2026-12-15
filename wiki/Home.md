@@ -2,7 +2,7 @@
 
 Ce wiki explique tout le système : le principe, l'électronique, l'alimentation par le compteur, la lecture de la téléinformation, le firmware, l'installation, Home Assistant, la fabrication du PCB et les tests.
 
-> **État du projet (décembre 2026)** : PCB rév. 2.2 routé et vérifié, firmware 2.2.0-c3 compilé et testé sur PC (décodeur, récepteur logiciel, simulations). **Pas encore validé sur une carte réelle.** Les valeurs de consommation sont des estimations à confirmer par la mesure.
+> **État du projet (décembre 2026)** : PCB rév. 2.3 routé et vérifié, firmware 2.2.0-c3 compilé et testé sur PC (décodeur, récepteur logiciel, simulations). **Pas encore validé sur une carte réelle.** Les valeurs de consommation sont des estimations à confirmer par la mesure.
 
 ---
 
@@ -90,7 +90,7 @@ Une trame n'est acceptée que si **toutes** ses lignes ont une somme de contrôl
 - Zone sans cuivre sous l'antenne de la C3 Mini (x ≥ 51 mm).
 - Projet KiCad complet dans [`hardware/kicad`](https://github.com/yessiman81/linky-TIC-ESP32-C3/tree/main/hardware/kicad).
 
-### Nomenclature principale (rév. 2.2)
+### Nomenclature principale (rév. 2.3)
 
 | Repère | Composant | Rôle |
 |---|---|---|
@@ -316,7 +316,7 @@ La date du compteur n'est pas publiée dans le JSON : elle change à chaque tram
 ## 10. Fabrication du PCB
 
 Fichiers dans [`hardware/fabrication`](https://github.com/yessiman81/linky-TIC-ESP32-C3/tree/main/hardware/fabrication) :
-- `linky-rev2.2-gerbers.zip` : Gerber RS-274X + perçages Excellon ;
+- `linky-rev2.3-gerbers.zip` : Gerber RS-274X + perçages Excellon ;
 - `CPL_linky-rev2_JLCPCB.csv` : positions des composants CMS ;
 - `BOM_linky-rev2_JLCPCB.csv` : nomenclature (colonne LCSC à compléter).
 

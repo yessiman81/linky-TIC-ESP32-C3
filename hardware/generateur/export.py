@@ -97,7 +97,8 @@ for r,b in G['crt'].items():
     for st in text_strokes(r,(b[0]+b[2])/2,ty,0.8): L['FS'].line(st,0.12)
 for s,x,y,h,rot in [("TIC: I1 I2 A",5.6,5.6,0.9,0),("+",25.6,7.2,1.0,0),("ANTENNE",54.5,15,1.4,90)]:
     for st in text_strokes(s,x,y,h,rot=rot): L['FS'].line(st,0.15)
-for st in text_strokes("LINKY TIC REV 2.2 - 2026",29,15,1.6): L['BS'].line([(58-px,py) for px,py in st],0.18)   # miroir face arrière
+for s_,x_,y_,h_ in [("LINKY TIC REV 2.3 - 2026",29,15,1.6),("YESSIMAN81",58-40,19.5,1.4),("GITHUB.COM/YESSIMAN81",58-40,21.8,0.9)]:
+    for st in text_strokes(s_,x_,y_,h_): L['BS'].line([(58-px,py) for px,py in st],0.18 if h_>1 else 0.13)   # miroir face arrière
 L['E'].line([(0,0),(BW,0),(BW,BH),(0,BH),(0,0)],0.1)
 for g_ in L.values(): g_.save()
 for kind in ('PTH','NPTH'):

@@ -1,6 +1,6 @@
-# Fabrication JLCPCB (rév. 2.2)
+# Fabrication JLCPCB (rév. 2.3)
 
-- `linky-rev2.2-gerbers.zip` : gerbers et perçages.
+- `linky-rev2.3-gerbers.zip` : gerbers et perçages.
 - `BOM_linky-rev2_JLCPCB.csv` : nomenclature avec les références LCSC vérifiées (décembre 2026).
 - `CPL_linky-rev2_JLCPCB.csv` : positions des composants (face supérieure).
 
@@ -33,7 +33,12 @@ Les résistances et condensateurs sont pris en **« Basique »** autant que poss
 | U5 | TLV3012BIDBVR | C20345924 | Étendu | indispensable (UVLO) |
 | U6 | LM66100DCKR | C2869734 | Étendu | |
 
-## U3 : optocoupleur en CMS (rév. 2.2b)
+## Historique des révisions du PCB
+
+- **rév. 2.3** (15/12/2026) : U3 en CMS (voir ci-dessous), R7 = 10 MΩ, rotations CPL corrigées, nom de l'auteur (YESSIMAN81 / GITHUB.COM/YESSIMAN81) sérigraphié au dos.
+- **rév. 2.2** : récepteur TIC PC814A / R1 680 Ω / R2 4,7 kΩ, idéal-diode LM66100 (anti-retour USB).
+
+## U3 : optocoupleur en CMS (rév. 2.3)
 
 Le Sharp PC814A traversant est arrêté et le LTV-814-A traversant est en rupture chez Mouser. U3 passe donc en **LTV-814S-TA1-A** (même puce que le LTV-814-A, pattes pliées pour la pose en surface), posé par JLCPCB.
 

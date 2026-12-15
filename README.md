@@ -6,9 +6,9 @@
 
 Module qui se branche sur le bornier TIC du Linky (**I1, I2, A**), **s'alimente sur le compteur lui-même** (aucun fil d'alimentation), lit les trames et les publie en Wi-Fi vers MQTT avec la découverte automatique Home Assistant.
 
-![PCB rév. 2.2](docs/images/routage.png)
+![PCB rév. 2.3](docs/images/routage.png)
 
-> **État (décembre 2026)** : PCB rév. 2.2 routé et vérifié, firmware 2.2.0-c3 compilé et testé sur PC. **Pas encore validé sur une carte réelle.**
+> **État (décembre 2026)** : PCB rév. 2.3 routé et vérifié, firmware 2.2.0-c3 compilé et testé sur PC. **Pas encore validé sur une carte réelle.**
 
 📖 **Documentation complète : [wiki](wiki/Home.md)** (principe, électronique, alimentation, réception, firmware, installation, Home Assistant, fabrication, tests, dépannage).
 

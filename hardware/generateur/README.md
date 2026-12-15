@@ -13,3 +13,5 @@ Outils Python qui ont servi à produire le projet KiCad de la rév. 2 (schéma, 
 | `comps.json`, `geom.json` | Composants, réseaux et géométrie des pastilles (utilisés par les simulations) |
 
 > Ces scripts contiennent encore les chemins absolus de l'environnement où ils ont été écrits (`/home/claude/...`) : à adapter avant de les relancer. Pour modifier la carte, le plus simple est de travailler directement dans KiCad sur `hardware/kicad/linky-rev2.kicad_pro`.
+
+> Le routeur parcourt des ensembles Python : lancer `PYTHONHASHSEED=0 python3 router.py` pour retrouver exactement le routage de la rév. 2.3 (avec une autre graine, le réseau 5V_C3 peut ne pas aboutir).
