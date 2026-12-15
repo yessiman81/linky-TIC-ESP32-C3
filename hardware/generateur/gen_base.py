@@ -113,13 +113,18 @@ def line(x1,y1,x2,y2,layer,w=0.12):
 def rect(b,layer,w=0.05):
     x1,y1,x2,y2=b; return " ".join([line(x1,y1,x2,y1,layer,w),line(x2,y1,x2,y2,layer,w),line(x2,y2,x1,y2,layer,w),line(x1,y2,x1,y1,layer,w)])
 
+import os
+SILK = json.load(open("/home/claude/route/silk.json"))["labels"] if os.path.exists("/home/claude/route/silk.json") else {}
 out = []
 for p in P:
     L = LIB[p["lib"]]
     smdonly = all(pd["kind"]=="smd" for pd in L["pads"])
     s = ['(footprint "%s" (layer "F.Cu") (uuid "%s") (at %s %s %s)' % (p["lib"], U(), f(OX+p["x"]), f(OY+p["y"]), f(p["rot"]))]
     c = L["crt"]
-    s.append(fp_text("Reference", p["ref"], 0, c[1]-0.7, "F.SilkS", 0.7))
+    _sk = SILK.get(p["ref"])
+    if _sk:   # position calculée par silk.py (sans chevauchement), convertie dans le repère de l'empreinte
+        _lx, _ly = rot(_sk[0]-p["x"], _sk[1]-p["y"], -p["rot"]); s.append(fp_text("Reference", p["ref"], _lx, _ly, "F.SilkS", _sk[2]))
+    else: s.append(fp_text("Reference", p["ref"], 0, c[1]-0.7, "F.SilkS", 0.7))
     s.append(fp_text("Value", p["val"], 0, c[3]+0.7, "F.Fab", 0.6))
     s.append('(attr %s)' % ("smd" if smdonly else "through_hole"))
     s.append(rect(c, "F.CrtYd"))

@@ -88,13 +88,14 @@ for r,pl in G['pads'].items():
 for t in R['tracks']: L['FCu' if t['layer']==0 else 'BCu'].line([(t['x1'],t['y1']),(t['x2'],t['y2'])],t['w'])
 for v in R['vias']:
     L['FCu'].flash_circ(v['x'],v['y'],0.6); L['BCu'].flash_circ(v['x'],v['y'],0.6); drills.setdefault(('PTH',0.3),[]).append((v['x'],v['y']))
-# sérigraphie : contours (courtyard) + références + textes
-for r,b in G['crt'].items():
-    if r in('H1','H2'): continue
-    if r=='C3': b=(27.6,6.5,49.6,23.5)
-    L['FS'].line([(b[0],b[1]),(b[2],b[1]),(b[2],b[3]),(b[0],b[3]),(b[0],b[1])],0.12)
-    ty=b[1]-0.65 if b[1]>1.2 else b[3]+0.65
-    for st in text_strokes(r,(b[0]+b[2])/2,ty,0.8): L['FS'].line(st,0.12)
+# sérigraphie : contours et repères placés sans chevauchement par silk.py
+SK=json.load(open('/home/claude/route/silk.json'))
+for r,b in SK['boxes'].items():
+    if b: L['FS'].line([(b[0],b[1]),(b[2],b[1]),(b[2],b[3]),(b[0],b[3]),(b[0],b[1])],0.12)
+for r,(x,y,h) in SK['labels'].items():
+    for st in text_strokes(r,x,y,h): L['FS'].line(st,0.12 if h>=0.7 else 0.1)
+# repère de broche 1 de U3 (point)
+for st in [[(11.75,17.75),(11.95,17.75),(11.95,17.95),(11.75,17.95),(11.75,17.75)]]: L['FS'].line(st,0.2)
 for s,x,y,h,rot in [("TIC: I1 I2 A",5.6,5.6,0.9,0),("+",25.6,7.2,1.0,0),("ANTENNE",54.5,15,1.4,90)]:
     for st in text_strokes(s,x,y,h,rot=rot): L['FS'].line(st,0.15)
 for s_,x_,y_,h_ in [("LINKY TIC REV 2.3 - 2026",29,15,1.6),("YESSIMAN81",58-40,19.5,1.4),("GITHUB.COM/YESSIMAN81",58-40,21.8,0.9)]:

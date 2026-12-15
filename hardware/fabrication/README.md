@@ -35,7 +35,7 @@ Les résistances et condensateurs sont pris en **« Basique »** autant que poss
 
 ## Historique des révisions du PCB
 
-- **rév. 2.3** (15/12/2026) : U3 en CMS (voir ci-dessous), R7 = 10 MΩ, rotations CPL corrigées, nom de l'auteur (YESSIMAN81 / GITHUB.COM/YESSIMAN81) sérigraphié au dos.
+- **rév. 2.3** (15/12/2026) : U3 en CMS (voir ci-dessous), R7 = 10 MΩ, rotations CPL corrigées, nom de l'auteur (YESSIMAN81 / GITHUB.COM/YESSIMAN81) sérigraphié au dos, repères de sérigraphie replacés sans chevauchement (C5 et R8 décalés de 1,6 mm à droite, points de test TP1–TP4 descendus de 0,2 mm, carte reroutée).
 - **rév. 2.2** : récepteur TIC PC814A / R1 680 Ω / R2 4,7 kΩ, idéal-diode LM66100 (anti-retour USB).
 
 ## U3 : optocoupleur en CMS (rév. 2.3)

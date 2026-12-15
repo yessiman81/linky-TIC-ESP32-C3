@@ -7,6 +7,7 @@ Outils Python qui ont servi à produire le projet KiCad de la rév. 2 (schéma, 
 | `build.py` + `gen_base.py` | Génère le schéma (`.kicad_sch`), le PCB placé (`.kicad_pcb`) et la BOM à partir de la liste des composants |
 | `check.py` | Vérifie que la netlist du schéma est identique à celle du PCB |
 | `router.py` | Routeur A* 2 couches (isolement 0,2 mm, pistes 0,3 à 0,5 mm, zone antenne interdite) |
+| `silk.py` | Place les repères de sérigraphie sans chevauchement (pastilles, contours, autres textes) → `silk.json`, lu par `gen_base.py` et `export.py` |
 | `verify.py` | Contrôle d'isolement et de connectivité du routage |
 | `export.py` | PCB routé, session Specctra (`.ses`), Gerber, perçages, CPL et BOM JLCPCB |
 | `rsch.py`, `apercu_pcb.py` | Aperçus en image |

@@ -27,9 +27,9 @@ comp("U5","TLV3012","TLV3012B","Package_TO_SOT_SMD:SOT-23-6","Texas Instruments"
 comp("R5","R","2M 1%",R0603,"","1 %","UVLO : diviseur haut",(15.6,11.6,0),(213.36,109.22),{"1":"VCAP","2":"SENSE"})
 comp("R6","R","1M 1%",R0603,"","1 %","UVLO : diviseur bas",(15.6,13.4,0),(213.36,124.46),{"1":"SENSE","2":"GND"})
 comp("R7","R","10M 1%",R0603,"","1 %","UVLO : hystérésis (marche 3,97 V / arrêt 3,31 V)",(15.6,15.2,0),(213.36,139.7),{"1":"UVLO_EN","2":"SENSE"})
-comp("C5","C","10n",C0603,"","X7R","Filtrage SENSE",(19.0,13.4,0),(213.36,154.94),{"1":"SENSE","2":"GND"})
+comp("C5","C","10n",C0603,"","X7R","Filtrage SENSE",(20.6,13.4,0),(213.36,154.94),{"1":"SENSE","2":"GND"})
 comp("Q2","NMOS","BSS138",SOT23,"onsemi","BSS138","Commande du transistor P",(19.6,9.8,0),(251.46,124.46),{"1":"UVLO_EN","2":"GND","3":"GATE_P"})
-comp("R8","R","1M",R0603,"","","Rappel grille Q3",(19.0,15.4,0),(251.46,149.86),{"1":"VCAP","2":"GATE_P"})
+comp("R8","R","1M",R0603,"","","Rappel grille Q3",(20.6,15.4,0),(251.46,149.86),{"1":"VCAP","2":"GATE_P"})
 comp("Q3","PMOS","AO3401A",SOT23,"Alpha & Omega","AO3401A","Interrupteur d'alimentation de la C3 Mini",(21.8,25.4,0),(289.56,124.46),{"1":"GATE_P","2":"VCAP","3":"VSW"})
 comp("U6","LM66100","LM66100","Package_TO_SOT_SMD:SOT-363_SC-70-6","Texas Instruments","LM66100DCKR","Idéal-diode 1,5 A : empêche l'USB (VBUS) de recharger le supercondensateur",(25.4,25.4,270),(289.56,160.02),{"1":"VSW","2":"GND","3":"5V_C3","4":"GND","5":"GND","6":"5V_C3"})
 comp("U3","PC814","LTV-814S-A","linky:SMDIP-4_W9.3mm","Lite-On","LTV-814S-TA1-A","Optocoupleur entrée AC, rang A (CTR 50–150 %), boîtier DIP-4 CMS (gull-wing) ; équivalent PC814A",(14.6,19.5,0),(76.2,144.78),{"1":"OPTO_IN","2":"I2","3":"OPTO_E","4":"3V3"})
@@ -42,7 +42,7 @@ comp("R10","R","470k 1%",R0603,"","1 %","Mesure tension : bas (rapport 3,128)",(
 comp("C6","C","100n",C0603,"","X7R","Filtrage ADC",(23.6,5.2,0),(76.2,226.06),{"1":"ADC_V","2":"GND"})
 comp("J2","C3J2","C3 Mini rangée 3V3–RST","Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical","","Barrette femelle 1x8 2,54 mm, H 8,5 mm (ou 11 mm)","Support LOLIN C3 Mini, rangée 1",(29.3,3.57,90),(355.6,66.04),{"1":"3V3","7":"ADC_V"})
 comp("J3","C3J3","C3 Mini rangée 5V–TX","Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical","","Barrette femelle 1x8 2,54 mm, H 8,5 mm (ou 11 mm)","Support LOLIN C3 Mini, rangée 2",(29.3,26.43,90),(355.6,129.54),{"1":"5V_C3","2":"GND","7":"TIC_RX"})
-for i,(n,x,y) in enumerate([("VCAP",17.4,28.6),("5V_C3",19.9,28.6),("3V3",22.5,28.6),("TIC_RX",25.1,28.6),("GND",7.6,26.0)]):
+for i,(n,x,y) in enumerate([("VCAP",17.4,28.8),("5V_C3",19.9,28.8),("3V3",22.5,28.8),("TIC_RX",25.1,28.8),("GND",7.6,26.0)]):
     comp("TP%d"%(i+1),"TP",n,"TestPoint:TestPoint_Pad_D1.5mm","","","Point de test "+n,(x,y,0),(177.8+i*25.4,213.36),{"1":n})
 comp("H1","MH","M2","MountingHole:MountingHole_2.2mm_M2","","","Trou de fixation M2",(3.0,2.6,0),(177.8,241.3),{})
 comp("H2","MH","M2","MountingHole:MountingHole_2.2mm_M2","","","Trou de fixation M2",(3.0,27.4,0),(203.2,241.3),{})
