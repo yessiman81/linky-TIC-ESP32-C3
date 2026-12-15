@@ -26,7 +26,7 @@ comp("C3","CPOL","1,5F 5,5V","linky:SuperCap_17x8.5x22_P12mm_Couche","CAP-XX","H
 comp("U5","TLV3012","TLV3012B","Package_TO_SOT_SMD:SOT-23-6","Texas Instruments","TLV3012B (DBV)","Comparateur + référence 1,242 V, démarrage auto",(11.6,13.4,0),(175.26,124.46),{"1":"UVLO_EN","2":"GND","3":"SENSE","4":"REF","5":"REF","6":"VCAP"})
 comp("R5","R","2M 1%",R0603,"","1 %","UVLO : diviseur haut",(15.6,11.6,0),(213.36,109.22),{"1":"VCAP","2":"SENSE"})
 comp("R6","R","1M 1%",R0603,"","1 %","UVLO : diviseur bas",(15.6,13.4,0),(213.36,124.46),{"1":"SENSE","2":"GND"})
-comp("R7","R","9M53 1%",R0603,"","1 %","UVLO : hystérésis (marche 3,99 V / arrêt 3,30 V)",(15.6,15.2,0),(213.36,139.7),{"1":"UVLO_EN","2":"SENSE"})
+comp("R7","R","10M 1%",R0603,"","1 %","UVLO : hystérésis (marche 3,97 V / arrêt 3,31 V)",(15.6,15.2,0),(213.36,139.7),{"1":"UVLO_EN","2":"SENSE"})
 comp("C5","C","10n",C0603,"","X7R","Filtrage SENSE",(19.0,13.4,0),(213.36,154.94),{"1":"SENSE","2":"GND"})
 comp("Q2","NMOS","BSS138",SOT23,"onsemi","BSS138","Commande du transistor P",(19.6,9.8,0),(251.46,124.46),{"1":"UVLO_EN","2":"GND","3":"GATE_P"})
 comp("R8","R","1M",R0603,"","","Rappel grille Q3",(19.0,15.4,0),(251.46,149.86),{"1":"VCAP","2":"GATE_P"})
@@ -137,7 +137,7 @@ for c in C:
         sch.append('(wire (pts (xy %s %s) (xy %s %s)) (stroke (width 0) (type default)) (uuid "%s"))' % (f(px),f(py),f(ex),f(ey),U()))
         sch.append('(label "%s" (at %s %s %d) (fields_autoplaced yes) %s (uuid "%s"))' % (net, f(ex), f(ey), ang, eff(justify=just), U()))
 for t,x,y in [("1. Entrée TIC, protection et redressement",25.4,33.02),("2. Régulation 5 V et stockage",152.4,33.02),
-              ("3. Démarrage automatique (UVLO) : marche 3,99 V, arrêt 3,30 V ; U6 = idéal-diode anti-retour USB",152.4,99.06),("4. Réception du signal TIC",25.4,119.38),
+              ("3. Démarrage automatique (UVLO) : marche 3,97 V, arrêt 3,31 V ; U6 = idéal-diode anti-retour USB",152.4,99.06),("4. Réception du signal TIC",25.4,119.38),
               ("5. Mesure de la tension du supercondensateur",25.4,193.04),("6. LOLIN C3 Mini v2.1 (sur barrettes)",330.2,33.02),
               ("7. Points de test et fixations",152.4,193.04)]:
     text(t, x, y, 2.0, True)

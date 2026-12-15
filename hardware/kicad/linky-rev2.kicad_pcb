@@ -170,7 +170,7 @@
   )
   (footprint "Resistor_SMD:R_0603_1608Metric" (layer "F.Cu") (uuid "037542bc-9632-4134-b370-455816b91686") (at 115.6 115.2 0)
   (property "Reference" "R7" (at 0 -1.45 0) (layer "F.SilkS") (uuid "78c85b06-f7ef-4072-b20a-8382aa243e84") (effects (font (size 0.7 0.7) (thickness 0.105))))
-  (property "Value" "9M53 1%" (at 0 1.45 0) (layer "F.Fab") (uuid "dc956440-8cbb-4702-843c-1de9cc6bfd6c") (effects (font (size 0.6 0.6) (thickness 0.09))))
+  (property "Value" "10M 1%" (at 0 1.45 0) (layer "F.Fab") (uuid "dc956440-8cbb-4702-843c-1de9cc6bfd6c") (effects (font (size 0.6 0.6) (thickness 0.09))))
   (attr smd)
   (path "/4220ed11-99f6-4dac-9b8d-4be0c03c9862") (sheetname "Racine") (sheetfile "linky-rev2.kicad_sch")
   (fp_line (start -1.5 -0.75) (end 1.5 -0.75) (stroke (width 0.05) (type solid)) (layer "F.CrtYd") (uuid "085c2d19-d613-4b73-aaf8-1c4f2e32867f")) (fp_line (start 1.5 -0.75) (end 1.5 0.75) (stroke (width 0.05) (type solid)) (layer "F.CrtYd") (uuid "a9d8a55d-b91b-4348-a9ed-6262388839ea")) (fp_line (start 1.5 0.75) (end -1.5 0.75) (stroke (width 0.05) (type solid)) (layer "F.CrtYd") (uuid "729030ed-d5b5-46da-9a64-8ce9e0f67e9a")) (fp_line (start -1.5 0.75) (end -1.5 -0.75) (stroke (width 0.05) (type solid)) (layer "F.CrtYd") (uuid "e2075c4e-1440-4b6d-9a09-78a26a494dd7"))

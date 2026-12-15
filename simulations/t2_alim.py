@@ -16,10 +16,10 @@ def seuils(R5, R6, R7, vref, vos=0.0, hint=0.0):
     von = (vt + hint / 2) * (1 + R5 / p(R6, R7))
     voff = (vt - hint / 2) * (1 + p(R5, R7) / R6)
     return von, voff
-von0, voff0 = seuils(2e6, 1e6, 9.53e6, 1.242)
+von0, voff0 = seuils(2e6, 1e6, 10e6, 1.242)
 N = 200000
 tol = lambda v, t: v * (1 + rng.uniform(-t, t, N))
-R5, R6, R7 = tol(2e6, .01), tol(1e6, .01), tol(9.53e6, .01)
+R5, R6, R7 = tol(2e6, .01), tol(1e6, .01), tol(10e6, .01)
 vref = 1.242 * (1 + rng.uniform(-.01, .01, N)) * (1 + rng.uniform(-1, 1, N) * 100e-6 * 35)   # 1 % + 100 ppm/°C sur ±35 °C
 vos = rng.uniform(-6e-3, 6e-3, N)                         # décalage max
 hint = rng.uniform(0, 12e-3, N)                           # hystérésis interne de la version B (≈ 6 mV typ.)

@@ -102,7 +102,7 @@ Une trame n'est acceptée que si **toutes** ses lignes ont une somme de contrôl
 | C4 | 4,7 µF 10 V | Stabilité du régulateur |
 | C3 | CAP-XX HY25R58E22V155RN ou CDE DGH155Q5R5 (1,5 F / 5,5 V) | Réserve d'énergie |
 | U5 | TLV3012B | Comparateur + référence 1,242 V (coupure basse tension) |
-| R5, R6, R7 | 2,00 M / 1,00 M / 9,53 M (1 %) | Seuils 3,99 V / 3,30 V |
+| R5, R6, R7 | 2,00 M / 1,00 M / 10 M (1 %) | Seuils 3,97 V / 3,31 V |
 | Q2, Q3 | BSS138, AO3401A | Interrupteur d'alimentation de la C3 Mini |
 | U6 | LM66100 (SC-70-6) | Idéal-diode : l'USB ne recharge pas le supercondensateur |
 | U3 | PC814A (ou LTV-814A) | Optocoupleur à entrée alternative |

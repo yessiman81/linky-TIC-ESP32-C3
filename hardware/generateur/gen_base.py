@@ -61,7 +61,7 @@ add("C2","Capacitor_SMD:C_0805_2012Metric",17.2,7.0,0,"4u7 10V",{"1":"VCAP","2":
 add("U5","Package_TO_SOT_SMD:SOT-23-6",11.6,13.4,0,"TLV3012B",{"1":"UVLO_EN","2":"GND","3":"SENSE","4":"REF","5":"REF","6":"VCAP"})
 add("R5","Resistor_SMD:R_0603_1608Metric",15.6,11.6,0,"2M 1%",{"1":"VCAP","2":"SENSE"})
 add("R6","Resistor_SMD:R_0603_1608Metric",15.6,13.4,0,"1M 1%",{"1":"SENSE","2":"GND"})
-add("R7","Resistor_SMD:R_0603_1608Metric",15.6,15.2,0,"9M53 1%",{"1":"UVLO_EN","2":"SENSE"})
+add("R7","Resistor_SMD:R_0603_1608Metric",15.6,15.2,0,"10M 1%",{"1":"UVLO_EN","2":"SENSE"})
 add("C6","Capacitor_SMD:C_0603_1608Metric",19.0,13.4,0,"10n",{"1":"SENSE","2":"GND"})
 add("Q2","Package_TO_SOT_SMD:SOT-23",19.6,9.8,0,"BSS138",{"1":"UVLO_EN","2":"GND","3":"GATE_P"})
 add("R8","Resistor_SMD:R_0603_1608Metric",19.0,15.4,0,"1M",{"1":"VCAP","2":"GATE_P"})

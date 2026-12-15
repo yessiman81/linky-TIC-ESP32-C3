@@ -16,7 +16,7 @@ Module qui se branche sur le bornier TIC du Linky (**I1, I2, A**), **s'alimente 
 
 ## Points clés
 
-- **Alimentation par la TIC** : pont BAT54 → régulateur HT7550-1 (5,0 V, entrée 24 V) → supercondensateur 1,5 F / 5,5 V → coupure basse tension (TLV3012B, marche 3,99 V / arrêt 3,30 V) → idéal-diode LM66100 → LOLIN C3 Mini. Démarrage automatique environ 4 minutes après le branchement.
+- **Alimentation par la TIC** : pont BAT54 → régulateur HT7550-1 (5,0 V, entrée 24 V) → supercondensateur 1,5 F / 5,5 V → coupure basse tension (TLV3012B, marche 3,97 V / arrêt 3,31 V) → idéal-diode LM66100 → LOLIN C3 Mini. Démarrage automatique environ 4 minutes après le branchement.
 - **Mode AUTO** : détection automatique historique (1200 bauds) / standard (9600 bauds), ou mode imposé.
 - **Toutes les étiquettes TIC** : Base, HC/HP, EJP, Tempo, triphasé, production, registre de statuts décodé, calendrier tarifaire… Une trame n'est acceptée que si toutes ses lignes sont valides (somme de contrôle, parité, chiffres).
 - **Mode standard fiabilisé** : récepteur logiciel autocalibré qui compense le retard de l'optocoupleur (d'après Bastien1307), + PC814A / R1 680 Ω / R2 4,7 kΩ.

@@ -35,11 +35,11 @@
 
 ### Coupure basse tension (démarrage automatique)
 - U5 : **TLV3012B** (SOT-23-6 : 1 OUT, 2 V−, 3 IN+, 4 IN−, 5 REF, 6 V+) : V+ = VCAP, IN− = REF, IN+ = SENSE, OUT = UVLO_EN.
-- R5 2,00 MΩ : VCAP → SENSE. R6 1,00 MΩ : SENSE → GND. R7 9,53 MΩ : UVLO_EN → SENSE. C5 10 nF : SENSE → GND.
+- R5 2,00 MΩ : VCAP → SENSE. R6 1,00 MΩ : SENSE → GND. R7 10 MΩ (9,53 MΩ à l’origine, introuvable chez JLCPCB) : UVLO_EN → SENSE. C5 10 nF : SENSE → GND.
 - Q2 **BSS138** : grille = UVLO_EN, source = GND, drain = GATE_P. R8 1 MΩ : VCAP → GATE_P.
 - Q3 **AO3401A** : source = VCAP, grille = GATE_P, drain = VSW.
 - U6 **LM66100** (rév. 2.1) : VIN = VSW, VOUT = 5V_C3 (broche 5V de la C3 Mini), CE relié à VOUT, GND/N.C./ST à la masse.
-- Seuils : marche 3,99 V, arrêt 3,30 V.
+- Seuils : marche 3,97 V, arrêt 3,31 V (3,99 / 3,30 V avec 9,53 MΩ).
 
 ### Signal TIC
 - U3 PC814A : LED tête-bêche entre I1 et I2 via R1 (680 Ω).
