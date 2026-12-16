@@ -114,7 +114,8 @@ def rect(b,layer,w=0.05):
     x1,y1,x2,y2=b; return " ".join([line(x1,y1,x2,y1,layer,w),line(x2,y1,x2,y2,layer,w),line(x2,y2,x1,y2,layer,w),line(x1,y2,x1,y1,layer,w)])
 
 import os
-SILK = json.load(open("/home/claude/route/silk.json"))["labels"] if os.path.exists("/home/claude/route/silk.json") else {}
+_SK = json.load(open("/home/claude/route/silk.json")) if os.path.exists("/home/claude/route/silk.json") else {}
+SILK = _SK.get("labels", {}); SILKDOTS = _SK.get("dots", {})
 out = []
 for p in P:
     L = LIB[p["lib"]]
@@ -125,6 +126,10 @@ for p in P:
     if _sk:   # position calculée par silk.py (sans chevauchement), convertie dans le repère de l'empreinte
         _lx, _ly = rot(_sk[0]-p["x"], _sk[1]-p["y"], -p["rot"]); s.append(fp_text("Reference", p["ref"], _lx, _ly, "F.SilkS", _sk[2]))
     else: s.append(fp_text("Reference", p["ref"], 0, c[1]-0.7, "F.SilkS", 0.7))
+    _dt = SILKDOTS.get(p["ref"])
+    if _dt:   # repère de broche 1 (point plein)
+        _lx, _ly = rot(_dt[0]-p["x"], _dt[1]-p["y"], -p["rot"])
+        s.append('(fp_circle (center %s %s) (end %s %s) (stroke (width 0.1) (type solid)) (fill solid) (layer "F.SilkS") (uuid "%s"))' % (f(_lx), f(_ly), f(_lx+_dt[2]), f(_ly), U()))
     s.append(fp_text("Value", p["val"], 0, c[3]+0.7, "F.Fab", 0.6))
     s.append('(attr %s)' % ("smd" if smdonly else "through_hole"))
     s.append(rect(c, "F.CrtYd"))

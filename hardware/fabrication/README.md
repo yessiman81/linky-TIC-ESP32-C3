@@ -68,6 +68,12 @@ Simulation `simulations/t2_alim.py` avec les tolérances à 1 % : marche 3,89–
 - Il remplace parfois une pièce « Basique » par une « Étendu » équivalente (vu pour C2, R1, R3) : cela ajoute des frais pour rien.
 - Les lignes « Unconfirmed » doivent être confirmées une par une, sinon elles ne sont pas posées.
 
+## Repères de broche 1 (sérigraphie)
+
+Depuis le 16/12/2026, chaque composant polarisé a un **point plein sérigraphié à côté de sa broche 1** : D1, D2, U2, U3, U5, Q1, Q2, Q3 (point en haut à gauche) et U6 (point en haut à droite, empreinte tournée de 270°). Le « + » de C3 est inchangé. JLCPCB avait demandé une confirmation pour U5 et U6 faute de repère : ces points lèvent le doute.
+
+Le lot commandé le 15/12/2026 n'a pas encore ces points ; ses placements ont été confirmés à JLCPCB sur leur image 2D.
+
 ## Rotations dans le fichier CPL
 
 Les modèles 3D de LCSC n'ont pas tous la même orientation de référence que les empreintes KiCad. Corrections appliquées d'après l'aperçu 3D de JLCPCB :

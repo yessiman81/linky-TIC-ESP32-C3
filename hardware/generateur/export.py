@@ -94,8 +94,10 @@ for r,b in SK['boxes'].items():
     if b: L['FS'].line([(b[0],b[1]),(b[2],b[1]),(b[2],b[3]),(b[0],b[3]),(b[0],b[1])],0.12)
 for r,(x,y,h) in SK['labels'].items():
     for st in text_strokes(r,x,y,h): L['FS'].line(st,0.12 if h>=0.7 else 0.1)
-# repère de broche 1 de U3 (point)
-for st in [[(11.75,17.75),(11.95,17.75),(11.95,17.95),(11.75,17.95),(11.75,17.75)]]: L['FS'].line(st,0.2)
+# repères de broche 1 : point plein (cercle de rayon r/2 tracé avec un trait de largeur r)
+import math as _m
+for r,(x,y,rd) in SK.get('dots',{}).items():
+    L['FS'].line([(x+rd/2*_m.cos(a*_m.pi/8), y+rd/2*_m.sin(a*_m.pi/8)) for a in range(17)], rd)
 for s,x,y,h,rot in [("TIC: I1 I2 A",5.6,5.6,0.9,0),("+",25.6,7.2,1.0,0),("ANTENNE",54.5,15,1.4,90)]:
     for st in text_strokes(s,x,y,h,rot=rot): L['FS'].line(st,0.15)
 for s_,x_,y_,h_ in [("LINKY TIC REV 2.3 - 2026",29,15,1.6),("YESSIMAN81",58-40,19.5,1.4),("GITHUB.COM/YESSIMAN81",58-40,21.8,0.9)]:
